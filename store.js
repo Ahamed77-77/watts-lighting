@@ -75,10 +75,11 @@ function save(){
   $('count').textContent=Object.values(bag).reduce((a,b)=>a+b,0);
   try{localStorage.setItem(storageKey,JSON.stringify(bag))}catch{}
 }
-function addItem(id,qty=1){bag[id]=Math.min(999,(bag[id]||0)+qty);save();cartView()}
+function addItem(id,qty=1){const old=bag[id]||0;bag[id]=Math.min(999,old+qty);save();wattsShop('add_to_cart',{[id]:bag[id]-old});cartView()}
 function adjust(id,d){
-  const n=bag[id]+d;
+  const old=bag[id],n=old+d;
   if(n>0)bag[id]=Math.min(n,999);else delete bag[id];
+  wattsShop(d>0?'add_to_cart':'remove_from_cart',{[id]:Math.abs((bag[id]||0)-old)});
   save();cartView();
 }
 function items(edit){
@@ -98,7 +99,8 @@ function cartView(){
 }
 const stores=['Home delivery','Nawala · 456 Nawala Road, Rajagiriya','Sangaraja · 516 Sri Sangaraja Mawatha, Colombo 12'];
 let customer={name:'',phone:'',method:'0',address:'',note:''};
-function checkout(){
+function checkout(editing=false){
+  if(!editing)wattsShop('begin_checkout',bag);
   openPane('Checkout',`<form id="details">
     <label>Full name<input name="name" autocomplete="name" maxlength="65" required pattern=".*[^ ].*" value="${esc(customer.name)}"></label>
     <label>Mobile number<input type="tel" name="phone" autocomplete="tel" placeholder="07X XXX XXXX" maxlength="18" required value="${esc(customer.phone)}"></label>
@@ -138,7 +140,7 @@ function review(){
     <pre>${esc(text)}</pre>
     <div class="hint">Your details will be passed to WhatsApp when you continue. Tap Send there. Your order is pending until the team confirms it. No payment is taken here.</div>
     <a class="primary wa" id="send" target="_blank" rel="noopener noreferrer" href="https://wa.me/${whatsapp}?text=${encodeURIComponent(text)}">Continue to WhatsApp</a>
-    <button class="link" onclick="checkout()">Edit details</button>
+    <button class="link" onclick="checkout(true)">Edit details</button>
     <button class="link" onclick="cartView()">Edit cart</button>
     <button class="link" id="copy">Copy message</button><div role="status" class="hint" id="status"></div>
     <button class="link full" hidden id="done">I sent the request · Clear cart</button>`);

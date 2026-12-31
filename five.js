@@ -12,4 +12,4 @@ function like5(toggle){
 }
 like5(false);
 async function share5(b){try{if(navigator.share)await navigator.share({title:document.title,url:location.href});else{await navigator.clipboard.writeText(location.href);b.textContent='Link copied'}}catch(e){if(e.name!=='AbortError')prompt('Copy product link',location.href)}}
-function buy5(id){if(ids().length){addItem(id,q4);return}bag[id]=q4;save();checkout()}
+function buy5(id){if(ids().length){addItem(id,q4);return}bag[id]=q4;save();wattsShop('add_to_cart',{[id]:q4});checkout()}
