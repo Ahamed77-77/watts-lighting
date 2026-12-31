@@ -2,24 +2,11 @@
 <html lang=en>
 <meta charset=utf-8>
 <meta name=viewport content="width=device-width, initial-scale=1">
-<title>WATTS Lighting Studio</title>
-<link rel="stylesheet" href="style.css">
-<body>
-<header>
-<a class="brand" href="#home" aria-label="WATTS home"><img src="images/watts-logo.webp" alt="WATTS" width="300" height="300"></a>
-<nav id="navigation" aria-label="Main navigation">
-<a href="#home">Home</a>
-<details><summary>Products</summary>
-<div class="submenu">
-<a href="#range">All ceiling lights</a>
-<button onclick="jump(0)">Round LED lights</button>
-<button onclick="jump(1)">Square LED lights</button>
-</div></details>
-<details><summary>Explore rooms</summary><div class="submenu" id="roomLinks"></div></details>
-<a href="#discover">About WATTS</a>
-<button onclick="show('guide')">Lighting guide</button>
-</nav>
-<button class="bag" onclick="cartView()">
+<title>WATTS LED Ceiling Lights in Sri Lanka | St. Anthony’s Homemart</title>
+<meta name="description" content="Compare round and square WATTS LED panel lights from 6W to 24W. Preview warm light and daylight, check prices and choose Nawala or Sangaraja pickup.">
+<link rel="stylesheet" href="style.css"><body><header>
+<a class="brand" href="index.html" aria-label="WATTS home"><img src="5e1aef932d.webp" alt="WATTS" width="300" height="300"></a>
+<nav id="navigation" aria-label="Main navigation"><a aria-current="page" href="index.html">Home</a><a href="products.html">Products</a><a href="index.html#studio">Studio</a><a href="about.html">About</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></nav><form class="find" role="search" action="products.html"><input name="q" type="search" placeholder="Search lights" aria-label="Search lights"><button aria-label="Search"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l7 7"/></svg></button></form><button class="bag" onclick="cartView()">
 <svg width="22" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" fill="none">
 <path d="M4 7h16l1 15H3Z M8 10V5a4 4 0 0 1 8 0v5"/>
 </svg>Cart (<span id="count">0</span>)</button>
@@ -29,7 +16,7 @@
 <section id="home">
 <div id="scene" role="img"></div>
 <section class="copy">
-<h1>Bright spaces.<br>Better living.</h1>
+<h1>WATTS LED<br>ceiling lights.</h1>
 <p>Compare warm light and daylight in the same room. WATTS ceiling lights from Rs. 1,188.</p>
 <button class="cta" onclick="document.getElementById('range').scrollIntoView()">Shop ceiling lights</button> <a class="compare" href="#studio">Compare lighting</a>
 </section>
@@ -52,13 +39,9 @@
 </div>
 </footer>
 </section>
-<section class="benefits" aria-label="Ceiling light features">
-<div><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M16 2 28 7V15Q28 24 16 30Q4 24 4 15V7Z M10 15l4 4 8-9"/></svg><span><b>3 years</b>Warranty</span></div>
-<div><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M3 5H29M8 5V12H24V5M4 12H28V18H4Z M16 23V29M8 22L5 27M24 22L27 27"/></svg><span><b>2-in-1</b>Mounting</span></div>
-<div><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M16 2a14 14 0 1 1-.01 0M16 8V16L22 20"/></svg><span><b>27,000 hours</b>Rated lifespan</span></div>
-<div><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M18 2 5 19H14L12 30 27 12H18Z"/></svg><span><b>100 lm/W</b>Light output per watt</span></div>
-</section>
-<section id="studio">
+<section id="why-watts"><small>WATTS LED CEILING LIGHTS</small><h2>Why Choose WATTS?</h2><div><article><img width="36" height="36" alt="" src="b5a6acfd03.png"><strong>3-year warranty</strong><span>On LED ceiling lights</span></article><article><img width="36" height="36" alt="" src="3788c18fc6.png"><strong>2-in-1 mounting</strong><span>Surface or recessed</span></article><article><img width="36" height="36" alt="" src="b493a18a44.png"><strong>27,000 hours</strong><span>Rated lifespan</span></article><article><img width="36" height="36" alt="" src="d58b3fdbb1.png"><strong>100 lm/W</strong><span>Light output per watt</span></article><article><img width="36" height="36" alt="" src="89f1f1d9c8.png"><strong>120° beam</strong><span>Wide light coverage</span></article><article><img width="36" height="36" alt="" src="87a336dd60.png"><strong>Anti-yellowing</strong><span>Polymer housing</span></article></div><p class="credit">Icons by <a href="https://www.flaticon.com/free-icon/warranty_17167663" target="_blank" rel="noopener">Luch Phou</a>, <a href="https://www.flaticon.com/free-icon/ceiling-lamp_8936105" target="_blank" rel="noopener">icon wind</a>, <a href="https://www.flaticon.com/free-icon/clock_9932613" target="_blank" rel="noopener">kawalanicon</a>, <a href="https://www.flaticon.com/free-icon/clean_18948902" target="_blank" rel="noopener">HAJICON</a>, <a href="https://www.flaticon.com/free-icon/light-beam_17152907" target="_blank" rel="noopener">faisalovers</a>, <a href="https://www.flaticon.com/free-icon/sparkle_6808239" target="_blank" rel="noopener">verry purnomo</a> on Flaticon</p></section>
+<section id="studio" aria-labelledby="studioTitle">
+<div class="studioIntro"><small>WATTS Lighting Studio</small><h2 id="studioTitle">Warm light or daylight?</h2></div>
 <div class="previewBlock">
 <div class="viewer" id="viewer">
 <div id="dayScene" class="sceneLayer" aria-hidden="true"></div>
@@ -67,58 +50,387 @@
 <div class="split"></div>
 <input id="slider" type="range" min="0" max="100" value="50" aria-label="Warm light share of room preview" oninput="slide(this.value)">
 </div>
-<div class="powerHead"><b>Power per light</b><output id="lumens" aria-live="polite"></output></div>
-<div class="powerBar" id="powerBar" role="group" aria-label="Power per light">
+<div class="hint">Drag the divider to compare both colours.</div></div>
+<div class="planner">
+<div class="duo">
+<label>Room<select id="place" onchange="room(+this.value)"><option value="0">Living room</option><option value="1">Bedroom</option><option value="2">Kitchen</option><option value="3">Office</option></select></label>
+<label>Shape<select id="formShape" onchange="plan()"><option value="0">Round</option><option value="1">Square</option></select></label>
+</div>
+<div class="settings">
+<div class="powerHead"><b>Wattage per light</b><output id="lumens" aria-live="polite"></output></div>
+<div class="powerBar" id="powerBar" role="group" aria-label="Wattage per light">
 <button onclick="setWatts(0)">6W</button>
 <button onclick="setWatts(1)">12W</button>
 <button onclick="setWatts(2)">18W</button>
 <button onclick="setWatts(3)">24W</button>
 </div>
 <input type="hidden" id="power" value="2">
-<div class="hint">Illustrative brightness. Light output estimated at 100 lm/W per panel.</div>
-</div>
-<div class="planner">
-<small>WATTS Lighting Studio</small>
-<h2>One room, two moods.</h2>
-<p>Drag to compare colours. Tap a wattage below the room to preview brightness. Quantity changes the order total only.</p>
-<div class="duo">
-<label>Room<select id="place" onchange="room(+this.value)"><option value="0">Living room</option><option value="1">Bedroom</option><option value="2">Kitchen</option><option value="3">Office</option></select></label>
-<label>Shape<select id="formShape" onchange="plan()"><option value="0">Round</option><option value="1">Square</option></select></label>
-</div>
-<div class="line"><b>Number of lights</b><div class="step"><button aria-label="Fewer lights" onclick="plan(-1)">−</button><output id="units">1</output><button aria-label="More lights" onclick="plan(1)">+</button></div></div>
+<div class="hint">Preview and light output are estimates.</div>
+<b class="toneTitle">Choose your light colour</b>
 <div id="estimates" class="duo" aria-live="polite"></div>
-<div id="difference" class="hint"></div>
-<button id="buyPlan" class="primary"></button>
-</div>
-</section>
-<section id="discover">
-<img loading="lazy" src="images/kitchen.webp" alt="Warm ceiling lighting over a timber kitchen island">
-<div>
-<small>Discover WATTS</small>
-<h2>Designed for modern living.</h2>
-<p>From the first cup of tea in the kitchen to a quiet evening in the living room, the colour of your light changes how a space feels.</p>
-<p>WATTS is part of the St. Anthony’s brand portfolio in Sri Lanka. Our round and square LED ceiling lights come in warm light and daylight, with four wattages from 6W to 24W.</p>
-<button class="story" onclick="historyPanel()">Discover our story</button>
-</div>
-</section>
+<div id="difference" aria-live="polite"></div>
+<div class="line"><b>Quantity</b><div class="step"><button aria-label="Fewer lights" onclick="plan(-1)">−</button><output id="units">1</output><button aria-label="More lights" onclick="plan(1)">+</button></div></div>
+<button id="buyPlan" class="primary"></button></div></div></section>
 <section id="range">
 <h2>Choose your ceiling light</h2>
 <p id="tone">
 </p>
-<div id="cards">
+<p><a style="color:#19429b" href="products.html">Search all 16 lighting options →</a></p><div id="cards">
 </div>
 </section>
-</main>
+<section id="spaces" aria-labelledby="spaceTitle">
+<small>LIGHTING BY ROOM</small>
+<h2 id="spaceTitle">Find the right light for your space</h2>
+<p>Choose a room to try our suggested light colour in the studio.</p>
+<div id="spaceChoices"></div>
+</section><section id="discover" aria-labelledby="heritageTitle">
+<img loading="lazy" src="be4c04d572.webp" alt="Warm WATTS ceiling lights above a timber kitchen island">
+<div><small>ST. ANTHONY’S · SRI LANKA</small>
+<h2 id="heritageTitle">WATTS LED ceiling lights</h2>
+<div class="proof"><div><strong>27,000 hours</strong>Rated lifespan</div><div><strong>3 years</strong>Product warranty</div></div>
+<p>St. Anthony’s began in Sri Lanka in 1942. Today, St. Anthony’s Homemart brings WATTS lighting to Sri Lankan homes, from warm light over the dining table to clear daylight at the kitchen counter.</p>
+<a class="seeLights" href="#range">Explore ceiling lights <span aria-hidden="true">→</span></a></div>
+</section>
+<section id="projectQuote" aria-labelledby="quoteTitle">
+<div><small>TRADE &amp; BULK ORDERS</small>
+<h2 id="quoteTitle">Planning a lighting project?</h2>
+<p>Tell us how many lights you need and where you need them. We’ll check stock and pricing for your project.</p></div>
+<a id="tradeLink" target="_blank" rel="noopener noreferrer">Request a quote on WhatsApp <span aria-hidden="true">↗</span></a>
+</section>
+<section id="faq"><div><small>WATTS SUPPORT</small><h2>Frequently asked questions</h2></div><div><details name="answers"><summary>Warm light or daylight?</summary><p>Warm light (3000K) gives bedrooms and living rooms a softer glow. Daylight (6500K) gives worktops and desks a cooler look. <a href="#studio">Compare both in the studio</a>.</p></details><details name="answers"><summary>Which wattage should I choose?</summary><p>Choose 6W, 12W, 18W or 24W. Higher wattages give more light in this range. Room size, ceiling height and the number of lights also affect brightness.</p></details><details name="answers"><summary>How can I mount the panel?</summary><p>The 2-in-1 design supports surface and recessed mounting. Ask your installer to confirm the fit before ordering.</p></details><details name="answers"><summary>What does the 3-year warranty mean?</summary><p>The warranty period is three years. The 27,000-hour figure is a rated lifespan. Contact Homemart with your model and receipt to check coverage.</p></details><details name="answers"><summary>Can I collect my order?</summary><p>Select Nawala or Sangaraja at checkout. Pickup is free. Wait for confirmation before visiting the showroom.</p></details><details name="answers"><summary>How do I confirm my order?</summary><p>Review your cart, choose delivery or pickup and continue to WhatsApp. Send the prepared message. The team will confirm availability, delivery charges and your final total.</p></details></div></section></main><div role="contentinfo" id="support">
+<div><a class="footLogo" href="index.html#home" aria-label="WATTS home"><img src="5e1aef932d.webp" alt="WATTS"></a>
+<a href="tel:+94762888886">Call 076 288 8886</a><a id="chatW" href="https://wa.me/94762888886" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 17a10 10 0 1 1 4 4L2 22Z"/><path d="M8 6q-3 6 8 12l2-3-4-2-1 1-3-3 1-1Z"/></svg> Chat on WhatsApp</a></div>
+<details><summary>Explore WATTS</summary><a href="blog.html">Lighting blog</a><a href="contact.html">Contact us</a><a href="products.html">Shop ceiling lights</a><a href="index.html#studio">Lighting studio</a><a href="index.html#spaces">Lighting by room</a><a href="about.html">About WATTS</a><a href="index.html#projectQuote">Bulk orders</a><a href="index.html#faq">Lighting FAQs</a></details>
+<details><summary>Ceiling lights</summary><a href="products.html?q=round">Round panels</a><a href="products.html?q=square">Square panels</a><a href="index.html#studio">Compare brightness</a><a href="products.html">Special offers</a></details>
+<details><summary>Customer care</summary><a href="index.html#faq">Warranty</a><a href="index.html#faq">Store pickup</a><a href="index.html#faq">Ordering &amp; delivery</a><a href="index.html#projectQuote">Project enquiries</a></details>
+<details><summary>Showroom pickup</summary>
+<a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Homemart+456+Nawala+Road+Rajagiriya"><b>Nawala ↗</b>456 Nawala Road, Rajagiriya</a>
+<a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Homemart+516+Sri+Sangaraja+Mawatha+Colombo+12"><b>Sangaraja ↗</b>516 Sri Sangaraja Mawatha, Colombo 12</a></details>
+<div class="endW"><div class="shareW">Share <a id="fbW" aria-label="Share on Facebook" target="_blank" rel="noopener">f</a><a id="waW" aria-label="Share on WhatsApp" target="_blank" rel="noopener"></a></div>St. Anthony’s Homemart · Sri Lanka<a href="index.html#home">Back to top ↑</a></div></div>
+<script>
+const wideFooter=matchMedia('(min-width:761px)');
+function setFooter(){document.querySelectorAll('#support details').forEach(d=>d.open=wideFooter.matches)}
+setFooter();wideFooter.addEventListener('change',setFooter)
+</script>
 <dialog id="panel" aria-label="WATTS store">
 </dialog>
-<script src="products.js">
+<script>
+// Rows follow the catalogue. Each pair is [Warm light, Daylight].
+const roundCodes = [[2,1], [4,3], [6,5], [8,7]];
+const squareCodes = [[10,9], [12,11], [14,13], [16,15]];
+function skuNumber(shapeIndex, wattIndex, lightMode) {
+  const codes = shapeIndex === 0 ? roundCodes : squareCodes;
+  return codes[wattIndex][lightMode - 1];
+}
+
+// Enter approved LKR prices by SKU. Missing values trigger a quote request.
+// HOMEMART brand page sale prices. Round 6W daylight and square 18W daylight unlisted.
+const prices = {
+ WAT0002:1188, WAT0003:1818, WAT0004:1818, WAT0005:2280,
+ WAT0006:2280, WAT0007:3036, WAT0008:2760, WAT0009:1188,
+ WAT0010:1188, WAT0011:1818, WAT0012:1818, WAT0014:2280,
+ WAT0015:3036, WAT0016:2760
+};
+const deliveryFee = null;
+const whatsapp = '94762888886';
+
 </script>
-<script src="script.js">
+<script>
+const imgs=["86b7a3a740.webp", "e129d05037.webp", "be4c04d572.webp", "b010b6c9c8.webp"];
+const $=id=>document.getElementById(id), names=['Living room','Bedroom','Kitchen','Office'],panel=$('panel'),bag={};
+let mode=1,shape=0,w=2;
+
+// Measured centre points and fixture bounds in each 627 x 627 room.
+const fixtures = [
+  [[206,42,92,37],[484,86,74,28],[320,129,58,20]],
+  [[201,50,86,34],[486,89,76,29],[309,135,60,21]],
+  [[190,53,80,30],[489,87,72,26],[324,120,56,19]],
+  [[206,48,82,31],[491,84,69,25],[337,113,61,21]]
+];
+let currentRoom=0, lastScene='';
+function drawLights(){
+  const square=Number($('formShape').value)===1;
+  const key=currentRoom+'-'+square;
+  if(key===lastScene)return;
+  lastScene=key;
+  const pc=n=>n/627*100+'%';
+  const panels=square?fixtures[currentRoom].map(([x,y,width,height])=>
+    `<i class="fixture" style="left:${pc(x)};top:${pc(y)};width:${pc(width)};height:${pc(height)}"></i>`
+  ).join(''):'';
+  const view=`<div class="roomPlane"><img src="${imgs[currentRoom]}" alt="">${panels}</div>`;
+  for(const id of ['dayScene','goldScene','scene']) $(id).innerHTML=view;
+  $('scene').setAttribute('aria-label',names[currentRoom]+' with '+(square?'square':'round')+' ceiling lights');
+}
+function room(i){
+  currentRoom=i;
+  $('place').value=i;
+  drawLights();
+  mark('rooms',i);
+}
+
+function mark(id,i){[...$(id).children].forEach((b,k)=>b.setAttribute('aria-pressed',k===i))}
+$('rooms').innerHTML=names.map((n,i)=>'<button onclick="room('+i+')"><img alt="" src="'+imgs[i]+'">'+n+'</button>').join('');
+
+function light(i){$('scene').setAttribute('data-off',String(i===0));mode=i;mark('modes',i);if(i){preferred=i;plan();choices.forEach(c=>c.t=i);renderRange()}$('scene').style.filter=['brightness(.31) saturate(.35) hue-rotate(170deg)','none','saturate(.42) brightness(1.28) url(#cool)'][i]}
+Array.from($('modes').children).forEach((b,i)=>b.onclick=()=>light(i));
+
+function openPane(title,html){panel.innerHTML='<div class="row"><h2>'+title+'</h2><button aria-label="Close" onclick="panel.close()">×</button></div>'+html;if(!panel.open)panel.showModal();panel.scrollTop=0;panel.querySelector('h2').tabIndex=-1;panel.querySelector('h2').focus()}
+
+function show(page){if(page==='guide')openPane('Lighting guide','<p>Warm light gives timber and fabrics a golden tone. Daylight gives a cooler, clearer appearance. Compare both in the same room.</p><p>These simulated scenes illustrate separate fixed-colour lights. Screen colours and actual brightness may differ.</p><button class="cta" onclick="panel.close()">Try the lights</button>');else openPane('Explore rooms',names.map((n,i)=>'<button onclick="room('+i+');panel.close()">'+n+'</button>').join('')+'<hr><button onclick="product()">Ceiling lights</button><button onclick="show(\'guide\')">Lighting guide</button>')}
+
+
+// Shared navigation for desktop and mobile
+const nav = $('navigation');
+const groups = [...nav.querySelectorAll('details')];
+function closeNav() {
+  groups.forEach(group => group.open = false);
+  nav.classList.remove('open');
+  $('menu').setAttribute('aria-expanded','false');
+}
+$('menu').onclick = () => {
+  if (nav.classList.contains('open')) return closeNav();
+  nav.classList.add('open');
+  $('menu').setAttribute('aria-expanded','true');
+};
+groups.forEach(group => group.addEventListener('toggle', () => {
+  if (group.open) groups.forEach(other => { if(other !== group) other.open = false });
+}));
+document.addEventListener('click', e => {
+  if (!e.target.closest('#menu, summary')) closeNav();
+});
+document.addEventListener('keydown', e => {
+  if(e.key !== 'Escape' || panel.open) return;
+  const active = groups.find(group => group.open);
+  if(nav.classList.contains('open')) $('menu').focus();
+  else if(active) active.querySelector('summary').focus();
+  closeNav();
+});
+function historyPanel(){
+  openPane('Our story', '<p>St. Anthony’s began in Sri Lanka in 1942. Over the decades, the group expanded from hardware into building materials, tools and products for the home.</p><p>Today, WATTS brings LED lighting to the group’s range, with ceiling lights for homes, offices and shops.</p><button class="cta" onclick="panel.close();location.hash=\'range\'">Explore ceiling lights</button>');
+}
+
+const choices=[{w:2,t:1},{w:2,t:1}], watts=[6,12,18,24];
+const catalogue={};
+for(let s=0;s<2;s++)for(let j=0;j<4;j++)for(let t=1;t<=2;t++){
+  const id=sku(s,j,t);
+  catalogue[id]={id,s,j,t,name:(s?'Square':'Round')+' LED ceiling light',spec:watts[j]+'W · '+(t===1?'Warm light 3000K':'Daylight 6500K')};
+}
+function sku(s,j,t){return 'WAT'+String(skuNumber(s,j,t)).padStart(4,'0')}
+const regularPrices={
+ WAT0002:1980,WAT0003:3030,WAT0004:3030,WAT0005:3800,WAT0006:3800,
+ WAT0007:5060,WAT0008:4600,WAT0009:1980,WAT0010:1980,WAT0011:3030,
+ WAT0012:3030,WAT0014:3800,WAT0015:5060,WAT0016:4600
+};
+function deal(id,q=1){
+ const now=prices[id],was=regularPrices[id];
+ if(!valid(now)) return '<div class="wattsDeal">Ask for price and availability</div>';
+ if(!(was>now)) return '<div class="wattsDeal">'+money(now)+' each</div>';
+ return `<div class="wattsDeal"><div class="was">Regular price <del>${money(was)}</del> · per light</div>
+ <div class="now"><strong>Offer price ${money(now)}</strong><em>${Math.round((was-now)*100/was)}% OFF</em></div>
+ <div class="saving">You save ${money((was-now)*q)}${q>1?' on '+q+' lights':''}</div></div>`
+}
+function money(n){return 'Rs. '+n.toLocaleString('en-LK',{maximumFractionDigits:2})}
+const valid=n=>Number.isFinite(n)&&n>=0;
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const ids=()=>Object.keys(bag);
+const storageKey='watts-order-v1';
+try{
+  for(const [id,n] of Object.entries(JSON.parse(localStorage.getItem(storageKey)||'{}')))
+    if(Object.hasOwn(catalogue,id)&&Number.isInteger(n)&&n>0&&n<=999)bag[id]=n;
+}catch{}
+function save(){
+  $('count').textContent=Object.values(bag).reduce((a,b)=>a+b,0);
+  try{localStorage.setItem(storageKey,JSON.stringify(bag))}catch{}
+}
+function jump(s){$('card'+s).scrollIntoView({block:'center'});$('card'+s).focus({preventScroll:true})}
+function product(){jump(shape)}
+function pick(s,key,value){
+  choices[s][key]=value;
+  $('formShape').value=s;
+  preferred=choices[s].t;
+  setWatts(choices[s].w);
+  renderRange();
+  $('opt'+s+key+value).focus({preventScroll:true});
+}
+function renderRange(){
+  $('tone').textContent='HOMEMART sale prices in LKR. Confirm availability, final price and delivery charges on WhatsApp.';
+  $('cards').innerHTML=choices.map(({w,t},s)=>{
+    const id=sku(s,w,t),item=catalogue[id];
+    function options(key,list){
+      return list.map((text,i)=>{
+        const value=i+(key==='t'?1:0);
+        return `<button id="opt${s}${key}${value}" aria-pressed="${choices[s][key]===value}" onclick="pick(${s},'${key}',${value})">${text}</button>`
+      }).join('')
+    }
+    return `<article id="card${s}" tabindex="-1">
+    <div class="stage"><div class="sample ${s?'square':''} ${t===2?'cool':''}"></div></div>
+    <div class="spec"><h3>${item.name}</h3>
+    <div class="line">${id}</div>${deal(id)}
+    <h4>Power</h4><div class="powers">${options('w',watts.map(n=>n+'W'))}</div>
+    <h4>Light colour</h4><div class="tones">${options('t',['Warm · 3000K','Day · 6500K'])}</div>
+    <button class="primary" onclick="addItem('${id}')">${valid(prices[id])?'Add to cart':'Add for quote'}</button>
+    </div></article>`
+  }).join('');
+}
+function addItem(id,qty=1){bag[id]=Math.min(999,(bag[id]||0)+qty);save();cartView()}
+function adjust(id,d){
+  const n=bag[id]+d;
+  if(n>0)bag[id]=Math.min(n,999);else delete bag[id];
+  save();cartView();
+}
+function items(edit){
+  return ids().map(id=>{
+    const x=catalogue[id];
+    return `<div class="item"><div class="sample ${x.s?'square':''} ${x.t===2?'cool':''}"></div>
+    <div><b>${x.name}</b><div class="hint">${x.spec} · ${id}</div>
+    ${edit?`<div class="step"><button aria-label="Decrease ${id}" ${bag[id]===1?'disabled':''} onclick="adjust('${id}',-1)">−</button>${bag[id]}<button aria-label="Increase ${id}" ${bag[id]>=999?'disabled':''} onclick="adjust('${id}',1)">+</button><button class="link" onclick="adjust('${id}',-999)">Remove</button></div>`:'Qty '+bag[id]}
+    ${valid(prices[id])?' · '+money(prices[id]*bag[id]):''}</div></div>`
+  }).join('')
+}
+function subtotal(){return ids().every(id=>valid(prices[id]))?ids().reduce((a,id)=>a+bag[id]*prices[id],0):null}
+function cartView(){
+  if(!ids().length)return openPane('Your cart','<p>Your cart is empty.</p><button class="primary" onclick="panel.close();location.hash=\'#range\'">Browse ceiling lights</button>');
+  openPane('Your cart',items(true)+`<div class="line total">Subtotal <b>${subtotal()===null?'Quote required':money(subtotal())}</b></div>
+  <button class="primary" onclick="checkout()">Checkout</button><button class="link full" onclick="panel.close()">Continue shopping</button>`)
+}
+const stores=['Home delivery','Nawala · 456 Nawala Road, Rajagiriya','Sangaraja · 516 Sri Sangaraja Mawatha, Colombo 12'];
+let customer={name:'',phone:'',method:'0',address:'',note:''};
+function checkout(){
+  openPane('Checkout',`<form id="details">
+    <label>Full name<input name="name" autocomplete="name" maxlength="65" required pattern=".*[^ ].*" value="${esc(customer.name)}"></label>
+    <label>Mobile number<input type="tel" name="phone" autocomplete="tel" placeholder="07X XXX XXXX" maxlength="18" required value="${esc(customer.phone)}"></label>
+    <fieldset><legend>Delivery or pickup</legend>${stores.map((x,i)=>`<label class="option"><input type="radio" name="method" value="${i}" ${+customer.method===i?'checked':''}>${i?'Pickup · ':''}${x}</label>`).join('')}</fieldset>
+    <label id="addressRow">Delivery address, including city<textarea name="address" maxlength="180" autocomplete="street-address" rows="2">${esc(customer.address)}</textarea></label>
+    <label>Order note (optional)<input name="note" maxlength="120" value="${esc(customer.note)}"></label>
+    <div class="hint">You can review all details before sharing them with HOMEMART.</div>
+    <button class="primary">Review request</button>
+    <button type="button" class="link full" onclick="cartView()">Back to cart</button>
+  </form>`);
+  const f=$('details'),a=f.elements.address,m=f.elements.phone;
+  function sync(){
+    customer=Object.fromEntries(new FormData(f));
+    const deliver=customer.method==='0';
+    $('addressRow').hidden=!deliver;a.required=deliver;
+    a.setCustomValidity(deliver&&!a.value.trim()?'Enter a delivery address and city.':'');
+    m.setCustomValidity(/^(0|[+]?94)7[0-9]{8}$/.test(m.value.replace(/[ ()-]/g,''))?'':'Enter a Sri Lankan mobile number, such as 077 123 4567.');
+  }
+  f.oninput=sync;f.onchange=sync;sync();
+  f.onsubmit=e=>{e.preventDefault();sync();if(f.reportValidity())review()}
+}
+function message(){
+  const c=customer, delivery=c.method==='0',sub=subtotal(),fee=delivery?deliveryFee:0;
+  return ['Hello HOMEMART, please confirm this WATTS order request.','',
+    ...ids().map(id=>`${bag[id]} × ${catalogue[id].name} · ${catalogue[id].spec} · ${id}${valid(prices[id])?' @ '+money(prices[id]):' · Please quote'}`),'',
+    'Name: '+c.name.trim(),'Mobile: '+c.phone.trim(),
+    delivery?'Deliver to: '+c.address.trim():'Pickup: '+stores[c.method],
+    ...(c.note.trim()?['Note: '+c.note.trim()]:[]),'',
+    'Items: '+(sub===null?'Please quote':money(sub)),
+    delivery?'Delivery: '+(valid(fee)?money(fee):'Please confirm fee'):'Pickup: Free',
+    ...(valid(sub)&&valid(fee)?['Estimated total: '+money(sub+fee)]:[]),
+    'Please confirm stock, final total and timing.'].join('\n')
+}
+function review(){
+  const text=message();
+  openPane('Review request',`<div class="hint">WhatsApp to HOMEMART · 076 288 8886</div>
+    <pre>${esc(text)}</pre>
+    <div class="hint">Your details will be passed to WhatsApp when you continue. Tap Send there. Your order is pending until the team confirms it. No payment is taken here.</div>
+    <a class="primary wa" id="send" target="_blank" rel="noopener noreferrer" href="https://wa.me/${whatsapp}?text=${encodeURIComponent(text)}">Continue to WhatsApp</a>
+    <button class="link" onclick="checkout()">Edit details</button>
+    <button class="link" onclick="cartView()">Edit cart</button>
+    <button class="link" id="copy">Copy message</button><div role="status" class="hint" id="status"></div>
+    <button class="link full" hidden id="done">I sent the request · Clear cart</button>`);
+  $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(text);$('status').textContent='Copied. Paste into WhatsApp.'}catch{$('status').textContent='Select the message above and copy it manually.'}};
+  $('send').onclick=()=>{$('done').hidden=false;$('status').textContent='If WhatsApp did not open, copy the message and send it to 076 288 8886.'};
+  $('done').onclick=()=>{ids().forEach(id=>delete bag[id]);save();customer={name:'',phone:'',address:'',method:'0',note:''};openPane('Cart cleared','<p>Check WhatsApp for the team’s reply. This website cannot verify delivery of your message.</p><button class="primary" onclick="panel.close()">Done</button>')};
+}
+panel.addEventListener('close',()=>panel.replaceChildren());
+
+let preferred=1, quantity=1;
+function slide(value){
+  $('viewer').style.setProperty('--cut',value+'%');
+  $('slider').setAttribute('aria-valuetext',value+'% warm light');
+}
+function chooseTone(t){
+  preferred=t;
+  plan();
+  $('tone'+t).focus({preventScroll:true});
+}
+// Relative visual exposure only. The three example fixtures stay fixed.
+function setWatts(index){
+  $('power').value=index;
+  plan();
+}
+function previewWatts(index){
+  const exposure=[0.56,0.79,1,1.21][index];
+  for(const id of ['scene','dayScene','goldScene']){
+    $(id).style.setProperty('--exposure',exposure);
+  }
+  mark('powerBar',index);
+  $('lumens').textContent='≈ '+(watts[index]*100).toLocaleString('en-LK')+' lm';
+}
+function plan(delta=0){
+  drawLights();
+  quantity=Math.max(1,Math.min(99,quantity+delta));
+  $('units').textContent=quantity;
+  const s=+$('formShape').value,j=+$('power').value;
+  previewWatts(j);
+  const ids=[sku(s,j,1),sku(s,j,2)];
+  const totals=ids.map(id=>prices[id]*quantity);
+  $('estimates').innerHTML=ids.map((id,i)=>`
+    <button id="tone${i+1}" onclick="chooseTone(${i+1})" aria-pressed="${preferred===i+1}">
+    ${i?'Daylight':'Warm light'}<b>${i?'6500K':'3000K'}${!valid(prices[id])?' · Get quote':prices[ids[0]]!==prices[ids[1]]?' · '+money(prices[id]):''}</b></button>`).join('');
+  $('difference').innerHTML=deal(ids[preferred-1],quantity);
+  const id=ids[preferred-1];
+  $('buyPlan').textContent=valid(prices[id])?'Add to cart · '+money(prices[id]*quantity):'Add to quote request';
+  $('buyPlan').onclick=()=>{choices[s]={w:j,t:preferred};renderRange();addItem(id,quantity)};
+}
+function exploreSpace(i){
+  room(i);
+  const tone=i<2?1:2;
+  preferred=tone;
+  plan();
+  $('slider').value=tone===1?70:30;
+  slide($('slider').value);
+  $('studioTitle').focus({preventScroll:true});
+}
+$('studioTitle').tabIndex=-1;
+$('spaceChoices').innerHTML=names.map((name,i)=>`<a href="#studio" onclick="exploreSpace(${i})">
+<img loading="lazy" alt="" src="${imgs[i]}"><strong>${i===3?'Home office':name}</strong>
+<span>${i<2?'Warm · 3000K':'Daylight · 6500K'}</span>
+<b>Try in studio</b></a>`).join('');
+$('tradeLink').href='https://wa.me/'+whatsapp+'?text='+encodeURIComponent('Hello Homemart, please quote for a bulk order of WATTS ceiling lights. Please confirm availability and pricing.\nQuantity: \nDelivery location or pickup: \nPreferred wattage and colour: ');
+window.addEventListener('pageshow',e=>{if(e.persisted)location.reload()});save();room(0);light(1);
+
 </script>
 <svg width="0" height="0" style="position:absolute">
 <filter id="cool" color-interpolation-filters="sRGB">
 <feColorMatrix values=".84 0 0 0 0 0 1 0 0 .02 0 0 1.18 0 .05 0 0 0 1 0"/>
 </filter>
 </svg>
-</body>
+<div id="floatW" hidden><a href="#home" aria-label="Back to top">↑</a><a id="helpW" href="https://wa.me/94762888886" aria-label="WhatsApp support" target="_blank" rel="noopener"></a></div>
+<dialog id="promoW" aria-labelledby="offerTitle">
+<div class="coverW"><button autofocus aria-label="Close offer" onclick="promoBox.close()">×</button><span>WATTS &nbsp; / &nbsp; LED CEILING LIGHTS</span></div>
+<div class="bodyW"><h2 id="offerTitle">Light up your home</h2><strong>40% <i>OFF</i></strong>
+<p>Selected WATTS LED ceiling lights</p><div>3-year warranty &nbsp; · &nbsp; 27,000-hour rated life</div>
+<button onclick="promoBox.close();location.hash='range';document.querySelector('#range').scrollIntoView()">Shop ceiling lights &nbsp; →</button>
+<small>Demo offer · Confirm prices and availability with Homemart.</small></div></dialog>
+<script>
+const promoBox=$('promoW'), expiryW=null; // Set an approved ISO campaign end date before launch
+function answerW(i){document.querySelectorAll('#faq details')[i].open=true}
+for(const id of ['waW','helpW'])$(id).append(document.querySelector('#chatW svg').cloneNode(true))
+const shareURL=encodeURIComponent(location.protocol.startsWith('http')?location.href.split('#')[0]:'https://www.homemart.lk/');
+$('fbW').href='https://www.facebook.com/sharer/sharer.php?u='+shareURL;
+$('waW').href='https://wa.me/?text='+shareURL;
+document.addEventListener('scroll',()=>{$('floatW').hidden=scrollY<450||$('support').getBoundingClientRect().top<innerHeight},{passive:true})
+let busyW=false;
+document.addEventListener('click',e=>{if(e.target.closest('button,select,input,details,a'))busyW=true},true)
+function offerW(){
+ if(busyW||document.hidden||document.querySelector('dialog[open]')||location.hash||ids().length||scrollY>innerHeight||document.activeElement!==document.body)return;
+ if(expiryW?Date.now()>=Date.parse(expiryW):location.protocol!=='file:')return;
+ try{if(Date.now()-Number(localStorage.getItem('wattsPromoLast'))<86400000)return;localStorage.setItem('wattsPromoLast',Date.now())}catch{return}
+ promoBox.showModal()
+}
+document.querySelector('.coverW').style.backgroundImage='linear-gradient(transparent 45%,#061838cc),url('+imgs[0]+')';
+setTimeout(offerW,10000)
+</script></body>
 </html>
