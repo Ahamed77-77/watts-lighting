@@ -426,11 +426,11 @@ let busyW=false;
 document.addEventListener('click',e=>{if(e.target.closest('button,select,input,details,a'))busyW=true},true)
 function offerW(){
  if(busyW||document.hidden||document.querySelector('dialog[open]')||location.hash||ids().length||scrollY>innerHeight||document.activeElement!==document.body)return;
- if(expiryW?Date.now()>=Date.parse(expiryW):location.protocol!=='file:')return;
- try{if(Date.now()-Number(localStorage.getItem('wattsPromoLast'))<86400000)return;localStorage.setItem('wattsPromoLast',Date.now())}catch{return}
+ if(expiryW && Date.now()>=Date.parse(expiryW))return;
+ try{if(Date.now()-Number(localStorage.getItem('wattsPromoV3'))<86400000)return;localStorage.setItem('wattsPromoV3',Date.now())}catch{return}
  promoBox.showModal()
 }
 document.querySelector('.coverW').style.backgroundImage='linear-gradient(transparent 45%,#061838cc),url('+imgs[0]+')';
-setTimeout(offerW,10000)
-</script></body>
+if(new URLSearchParams(location.search).has('previewOffer'))promoBox.showModal();else setTimeout(offerW,10000)
+</script><script src="search.js"></script></body>
 </html>
