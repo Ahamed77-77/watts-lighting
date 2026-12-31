@@ -409,7 +409,7 @@ window.addEventListener('pageshow',e=>{if(e.persisted)location.reload()});save()
 </svg>
 <div id="floatW" hidden><a href="#home" aria-label="Back to top">↑</a><a id="helpW" href="https://wa.me/94762888886" aria-label="WhatsApp support" target="_blank" rel="noopener"></a></div>
 <dialog id="promoW" aria-labelledby="offerTitle">
-<div class="coverW"><button autofocus aria-label="Close offer" onclick="promoBox.close()">×</button><span>WATTS &nbsp; / &nbsp; LED CEILING LIGHTS</span></div>
+<div class="coverW" style="height:64px;background:#1d3f96;align-items:center;padding:0 55px 0 18px;text-align:left;border-bottom:3px solid #e8582b"><button autofocus aria-label="Close offer" onclick="promoBox.close()">×</button><span>WATTS &nbsp; / &nbsp; LED CEILING LIGHTS</span></div>
 <div class="bodyW"><h2 id="offerTitle">Light up your home</h2><strong>40% <i>OFF</i></strong>
 <p>Selected WATTS LED ceiling lights</p><div>3-year warranty &nbsp; · &nbsp; 27,000-hour rated life</div>
 <button onclick="promoBox.close();location.hash='range';document.querySelector('#range').scrollIntoView()">Shop ceiling lights &nbsp; →</button>
@@ -430,7 +430,6 @@ function offerW(){
  try{if(Date.now()-Number(localStorage.getItem('wattsPromoV3'))<86400000)return;localStorage.setItem('wattsPromoV3',Date.now())}catch{return}
  promoBox.showModal()
 }
-document.querySelector('.coverW').style.backgroundImage='linear-gradient(transparent 45%,#061838cc),url('+imgs[0]+')';
 if(new URLSearchParams(location.search).has('previewOffer'))promoBox.showModal();else setTimeout(offerW,3000)
 </script><script src="search.js"></script></body>
 </html>
