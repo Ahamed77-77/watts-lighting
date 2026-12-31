@@ -43,7 +43,7 @@ document.addEventListener('keydown', e => {
   closeNav();
 });
 const choices=[{w:2,t:1},{w:2,t:1}], watts=[6,12,18,24];
-const catalogue={};
+const paths4={"WAT0007": "led-panel-round-24w-6500k.html", "WAT0009": "led-panel-square-6w-6500k.html", "WAT0006": "led-panel-round-18w-3000k.html", "WAT0004": "led-panel-round-12w-3000k.html", "WAT0012": "led-panel-square-12w-3000k.html", "WAT0001": "led-panel-round-6w-6500k.html", "WAT0015": "led-panel-square-24w-6500k.html", "WAT0014": "led-panel-square-18w-3000k.html", "WAT0013": "led-panel-square-18w-6500k.html", "WAT0016": "led-panel-square-24w-3000k.html", "WAT0002": "led-panel-round-6w-3000k.html", "WAT0005": "led-panel-round-18w-6500k.html", "WAT0008": "led-panel-round-24w-3000k.html", "WAT0011": "led-panel-square-12w-6500k.html", "WAT0010": "led-panel-square-6w-3000k.html", "WAT0003": "led-panel-round-12w-6500k.html"};const codes4={"WAT0007": "018138", "WAT0009": "018136", "WAT0006": "018139", "WAT0004": "018141", "WAT0012": "018133", "WAT0001": "018144", "WAT0015": "018130", "WAT0014": "018131", "WAT0013": "018132", "WAT0016": "018129", "WAT0002": "018143", "WAT0005": "018140", "WAT0008": "018137", "WAT0011": "018134", "WAT0010": "018135", "WAT0003": "018142"};const catalogue={};
 for(let s=0;s<2;s++)for(let j=0;j<4;j++)for(let t=1;t<=2;t++){
   const id=sku(s,j,t);
   catalogue[id]={id,s,j,t,name:(s?'Square':'Round')+' LED ceiling light',spec:watts[j]+'W · '+(t===1?'Warm light 3000K':'Daylight 6500K')};
@@ -85,7 +85,7 @@ function items(edit){
   return ids().map(id=>{
     const x=catalogue[id];
     return `<div class="item"><div class="sample ${x.s?'square':''} ${x.t===2?'cool':''}"></div>
-    <div><b>${x.name}</b><div class="hint">${x.spec} · ${id}</div>
+    <div><b>${x.name}</b><div class="hint">${x.spec} · ${codes4[id]}</div>
     ${edit?`<div class="step"><button aria-label="Decrease ${id}" ${bag[id]===1?'disabled':''} onclick="adjust('${id}',-1)">−</button>${bag[id]}<button aria-label="Increase ${id}" ${bag[id]>=999?'disabled':''} onclick="adjust('${id}',1)">+</button><button class="link" onclick="adjust('${id}',-999)">Remove</button></div>`:'Qty '+bag[id]}
     ${valid(prices[id])?' · '+money(prices[id]*bag[id]):''}</div></div>`
   }).join('')
@@ -123,7 +123,7 @@ function checkout(){
 function message(){
   const c=customer, delivery=c.method==='0',sub=subtotal(),fee=delivery?deliveryFee:0;
   return ['Hello HOMEMART, please confirm this WATTS order request.','',
-    ...ids().map(id=>`${bag[id]} × ${catalogue[id].name} · ${catalogue[id].spec} · ${id}${valid(prices[id])?' @ '+money(prices[id]):' · Please quote'}`),'',
+    ...ids().map(id=>`${bag[id]} × ${catalogue[id].name} · ${catalogue[id].spec} · ${codes4[id]}${valid(prices[id])?' @ '+money(prices[id]):' · Please quote'}`),'',
     'Name: '+c.name.trim(),'Mobile: '+c.phone.trim(),
     delivery?'Deliver to: '+c.address.trim():'Pickup: '+stores[c.method],
     ...(c.note.trim()?['Note: '+c.note.trim()]:[]),'',

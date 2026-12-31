@@ -585,3 +585,27 @@ header .launch:focus-visible{outline:2px solid white}
 .mini i{width:72%;aspect-ratio:1;background:#ffe4ad;border:4px solid white;box-shadow:0 4px 7px #142e6830;border-radius:50%}
 .mini .s1{border-radius:5px}.mini .t2{background:#d4ecff}
 @media(max-width:760px){header .launch{width:100%}#quick{margin:3vh auto}.qtop{padding:12px;gap:6px}.qtop label{gap:6px;padding:0 9px}#qlist a{grid-template-columns:42px 1fr auto;font-size:14px;padding:12px 2px;gap:8px}.mini{height:42px}#qlist em,#qlist b{font-size:12px}}
+
+.crumb4{font-size:14px;margin-bottom:24px}
+.pdp,.info4{display:grid;grid-template-columns:1fr 1fr;gap:5vw}
+.pdp h1{font-size:clamp(29px,3.1vw,48px);margin-bottom:15px}
+.photo4{position:relative;background:white;width:100%;border-radius:20px;overflow:hidden;border:1px solid #dde4f3}
+.photo4 img,.tile img.real4{object-fit:contain;background:white;width:100%;height:clamp(260px,34vw,490px)}
+.tile img.real4{height:195px}
+.photo4 span{position:absolute;bottom:12px;right:14px;font-size:14px;background:#edf3ff;padding:8px;border-radius:20px}
+#zoom4{width:min(95vw,850px)}#zoom4 img{width:100%}
+.room4{display:block;text-align:center;margin:12px 0;font-size:14px}
+.price4{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.price4 b{font-size:30px;color:#19429b}.price4 em{background:#b73713;color:white;padding:5px 8px;font:bold 13px Arial;border-radius:6px}
+.green4{color:#096540;margin-top:5px}
+.options4,.buy4,.related4{display:flex;align-items:center;gap:8px;margin:14px 0}
+.options4 b{width:19%;font-size:14px}
+.options4 a,.buy4 button:not(.primary),.related4 a{flex:1;border-radius:10px;background:white;border:1px solid #c4d1e5;line-height:44px;text-align:center;text-decoration:none;font-size:15px}
+.options4 a.on{background:#e5edff;border:2px solid #214cae;line-height:42px}
+.buy4{background:#f5f7fc;padding:9px 0}.buy4 .primary{flex:5;margin:0;width:auto}.buy4 output{min-width:24px;text-align:center}
+.page .terms4{font-size:14px}
+.info4{border-top:1px solid #dbe2f1;margin-top:24px;padding-top:16px}
+.info4 table{width:100%;border-collapse:collapse;text-align:left}
+.info4 td,.info4 th{padding:13px 6px;border-bottom:1px solid #dbe2f1;font-size:15px}
+.info4 h2:not(:first-child){font-size:18px}
+.support4 summary{padding:18px 0;font-weight:bold;border-bottom:1px solid #ced9ec}
+@media(max-width:760px){.pdp,.info4{display:block}.photo4 img{height:185px}.page .pdp p{font-size:15px}.price4 b{font-size:24px}.options4{gap:5px}.options4 a{font-size:14px}.related4{display:grid}.buy4 .primary{font-size:14px;flex:4}.crumb4{margin-bottom:12px}.room4{margin:10px 0 18px}}
