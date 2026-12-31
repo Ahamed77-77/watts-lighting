@@ -1,0 +1,32 @@
+header .bag{position:relative;width:53px;height:50px;justify-content:center;flex:none;color:white}
+header .bag svg{margin:4px 9px 0 0}
+#count{position:absolute;top:1px;right:0;min-width:22px;padding:0 5px;border:2px solid #1e429a;border-radius:24px;background:#d52036;color:white;font:bold 13px/20px Arial}
+.services5,.brands5>div{display:flex}
+.services5{background:#1e429a;padding:22px 4%;border-top:3px solid #ed5929}
+.services5 a{flex:1;display:flex;align-items:center;justify-content:center;gap:12px;color:white;text-decoration:none;font-size:14px}
+.services5 b{display:block;margin-bottom:5px;font-size:16px}
+.services5 svg{width:30px;stroke:white;fill:none;stroke-width:1.5}
+.brands5{background:white;text-align:center;color:#142e68;padding:32px 4%}
+.brands5>div{overflow:auto;scroll-snap-type:x mandatory}
+.brands5 span{flex:0 0 16.66%;font-weight:bold;padding:20px 0;scroll-snap-align:start}
+.page:has(.pdp){padding:26px 4% 60px;background:white}
+.pdp{grid-template-columns:1fr 1.04fr .54fr;gap:3vw}
+.pdp h1{font-size:clamp(27px,2.35vw,38px)}
+.gallery5{position:relative}
+.badge5{position:absolute;z-index:1;right:12px;top:12px;background:#c83315;border-radius:22px;color:white;padding:9px 13px;font-size:14px}
+.price4 em{display:none}
+.thumb5,.actions5,.buy4{display:flex;gap:10px;justify-content:center;margin:10px 0;background:white}
+.thumb5 button{padding:2px;border-radius:10px;border:2px solid #dae1ee}
+.thumb5 button[aria-pressed=true]{border-color:#1d3f96}
+.thumb5 img{width:58px;height:48px;object-fit:cover;border-radius:6px;display:block}
+#sum5{margin-left:auto;flex:4;text-align:right;font-size:20px}
+.actions5 button{flex:1;background:#1d3f96;color:white;border-radius:10px;font-weight:bold;min-height:50px}
+.actions5 button+button{background:#087649}
+.side5{align-self:start;background:#f2f6fc;padding:20px;border-radius:16px;font-size:15px}
+.side5 div{padding:16px 0;border-bottom:1px solid #d7dfed;color:#51617b}
+.side5 strong,.side5 a,.side5 button{display:block;margin-top:6px;color:#142e68}
+.side5 button,.side5 .ask5{width:100%;text-align:center;border:1px solid #c4cfde;border-radius:8px;background:white;padding:12px 3px;text-decoration:none;font-size:14px}
+.side5 .ask5{margin-top:16px;color:#087649}
+.info4{display:block}.info4 table{max-width:100%}.info4 tr:nth-child(odd){background:#f5f8fd}.info4 th{width:44%}
+@media(max-width:1050px){.pdp{grid-template-columns:1fr 1fr}.side5{grid-column:1/-1}.services5{display:grid;grid-template-columns:1fr 1fr;gap:20px}.brands5 span{flex-basis:33.33%}}
+@media(max-width:760px){.pdp{display:block}.thumb5 img{height:37px;width:48px}.actions5{position:fixed;bottom:0;left:0;right:0;z-index:9;margin:0;padding:10px 4% calc(10px + env(safe-area-inset-bottom));box-shadow:0 -3px 12px #1321441a}body:has(.actions5){padding-bottom:82px}html:has(.actions5){scroll-padding-bottom:85px}.services5 a{justify-content:start;font-size:11px;gap:6px}.services5 b{font-size:13px}.services5 svg{width:23px}.brands5 span{font-size:13px}.badge5{font-size:11px}.page .pdp p{margin:10px 0}.options4{margin:8px 0}}
