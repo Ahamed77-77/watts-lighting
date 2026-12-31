@@ -40,3 +40,10 @@ header .bag svg{margin:4px 9px 0 0}
 .photo4 img{display:block;padding:8%;height:clamp(290px,32vw,460px)}
 .photo4 img[alt*="inspiration"]{padding:0;object-fit:cover!important}
 @media(max-width:800px){.brands5>div{grid-template-columns:repeat(3,1fr);gap:5px}.photo4 img{height:clamp(210px,65vw,345px);padding:16px}.thumb5 img{width:58px;height:46px}}
+@media(max-width:800px){
+.brands5.ready>div{display:block;overflow:hidden}
+.brands5 .track{display:grid;grid-template-rows:repeat(3,auto);grid-auto-flow:column;grid-auto-columns:calc(100% / 3);align-items:center;row-gap:12px;justify-items:center}
+.brands5 .track img{width:94%;aspect-ratio:320/182;object-fit:contain}
+.brands5.ready>div.controls{display:flex;justify-content:center;gap:12px;margin-top:18px}
+.brands5 .controls button{border-radius:50%;background:#eef3ff;color:#1d3f96;width:44px;height:44px;display:grid;place-items:center}
+}
