@@ -82,11 +82,12 @@ function adjust(id,d){
   wattsShop(d>0?'add_to_cart':'remove_from_cart',{[id]:Math.abs((bag[id]||0)-old)});
   save();cartView();
 }
+function demo77(id){return ['WAT0001','WAT0013'].includes(id)}
 function items(edit){
   return ids().map(id=>{
     const x=catalogue[id];
     return `<div class="item"><div class="sample ${x.s?'square':''} ${x.t===2?'cool':''}"></div>
-    <div><b>${x.name}</b><div class="hint">${x.spec} · ${codes4[id]}</div>
+    <div><b>${x.name}</b><div class="hint">${x.spec} · ${codes4[id]}${demo77(id)?' · Demo price, confirm stock':''}</div>
     ${edit?`<div class="step"><button aria-label="Decrease ${id}" ${bag[id]===1?'disabled':''} onclick="adjust('${id}',-1)">−</button>${bag[id]}<button aria-label="Increase ${id}" ${bag[id]>=999?'disabled':''} onclick="adjust('${id}',1)">+</button><button class="link" onclick="adjust('${id}',-999)">Remove</button></div>`:'Qty '+bag[id]}
     ${valid(prices[id])?' · '+money(prices[id]*bag[id]):''}</div></div>`
   }).join('')
@@ -125,13 +126,13 @@ function checkout(editing=false){
 function message(){
   const c=customer, delivery=c.method==='0',sub=subtotal(),fee=delivery?deliveryFee:0;
   return ['Hello HOMEMART, please confirm this WATTS order request.','',
-    ...ids().map(id=>`${bag[id]} × ${catalogue[id].name} · ${catalogue[id].spec} · ${codes4[id]}${valid(prices[id])?' @ '+money(prices[id]):' · Please quote'}`),'',
+    ...ids().map(id=>`${bag[id]} × ${catalogue[id].name} · ${catalogue[id].spec} · ${codes4[id]}${valid(prices[id])?(demo77(id)?' · Demo price, please quote instead of ':' @ ')+money(prices[id]):' · Please quote'}`),'',
     'Name: '+c.name.trim(),'Mobile: '+c.phone.trim(),
     delivery?'Deliver to: '+c.address.trim():'Pickup: '+stores[c.method],
     ...(c.note.trim()?['Note: '+c.note.trim()]:[]),'',
-    'Items: '+(sub===null?'Please quote':money(sub)),
+    (ids().some(demo77)?'Illustrative subtotal including demo prices: ':'Items: ')+(sub===null?'Please quote':money(sub)),
     delivery?'Delivery: '+(valid(fee)?money(fee):'Please confirm fee'):'Pickup: Free',
-    ...(valid(sub)&&valid(fee)?['Estimated total: '+money(sub+fee)]:[]),
+    ...(valid(sub)&&valid(fee)&&!ids().some(demo77)?['Estimated total: '+money(sub+fee)]:[]),
     'Please confirm stock, final total and timing.'].join('\n')
 }
 function review(){

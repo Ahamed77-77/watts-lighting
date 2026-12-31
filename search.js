@@ -7,10 +7,10 @@ box.innerHTML='<div class="qtop"><label>'+icon+'<input autofocus type="text" inp
 document.body.append(box);
 const input=box.querySelector('input'),list=box.querySelector('#qlist'),status=box.querySelector('#qstatus');
 function draw(){
- const words=input.value.trim().toLowerCase().replace(/(\d)\s+w/g,'$1w').replace(/lights/g,'light').replace(/warm white/g,'warm').split(/\s+/);
- const found=Object.values(catalogue).filter(p=>words.every(w=>[codes[p.id],p.name,p.spec,p.id,'LED panel watts',p.t===1?'white':'cool'].join(' ').toLowerCase().split(' ').some(v=>v.startsWith(w))));
+ const words=input.value.trim().toLowerCase().replace(/(\d+)\s*(?:watts?|w)\b/g,'$1w').replace(/(\d+)\s+k\b/g,'$1k').replace(/lights/g,'light').replace(/warm white/g,'warm').split(/\s+/);
+ const found=Object.values(catalogue).filter(p=>words.every(w=>[codes[p.id],p.name,p.spec,p.id,'LED panel watts ceiling light',p.t===1?'white':'cool'].join(' ').toLowerCase().split(' ').some(v=>v.startsWith(w))));
  status.textContent=found.length?'PRODUCTS  ·  '+found.length:'No matches. Try round, square or 12W.';
- list.innerHTML=found.map(p=>'<a data-code="'+p.id+'" href="'+routes[p.id]+'"><span class="mini"><i class="s'+p.s+' t'+p.t+'"></i></span><span>'+ (p.s?'Square':'Round')+' LED panel · '+watts[p.j]+'W<em>'+(p.t===1?'Warm white · 3000K':'Daylight · 6500K')+'</em></span><b>'+(valid(prices[p.id])?money(prices[p.id]):'Get quote')+'</b></a>').join('');
+ list.innerHTML=found.map(p=>'<a data-code="'+p.id+'" href="'+routes[p.id]+'"><span class="mini"><i class="s'+p.s+' t'+p.t+'"></i></span><span>'+ (p.s?'Square':'Round')+' LED panel · '+watts[p.j]+'W<em>'+(p.t===1?'Warm white · 3000K':'Daylight · 6500K')+'</em></span><b>'+(valid(prices[p.id])?money(prices[p.id])+(['WAT0001','WAT0013'].includes(p.id)?'<em>Demo price</em>':''):'Get quote')+'</b></a>').join('');
  list.scrollTop=0
 }
 launch.onclick=()=>{closeNav();draw();box.showModal();input.focus()};
