@@ -3,7 +3,7 @@ const routes={"WAT0007": "led-panel-round-24w-6500k.html", "WAT0009": "led-panel
 form.outerHTML='<button class="find launch" aria-haspopup="dialog">Search lights '+icon+'</button>';
 const launch=document.querySelector('.launch'),box=document.createElement('dialog');
 box.id='quick';box.setAttribute('aria-label','Search WATTS products');
-box.innerHTML='<div class="qtop"><label>'+icon+'<input autofocus type="text" inputmode="search" placeholder="Search lights, e.g. 18W" aria-label="Search products"></label><button aria-label="Close search" style="font-size:26px">&times;</button></div><div id="qstatus" role="status"></div><div id="qlist"></div>';
+box.innerHTML='<div class="qtop"><label>'+icon+'<input autofocus type="text" inputmode="search" placeholder="Search lights…" aria-label="Search products"></label><button aria-label="Close search" style="font-size:26px">&times;</button></div><div id="qstatus" role="status"></div><div id="qlist"></div>';
 document.body.append(box);
 const input=box.querySelector('input'),list=box.querySelector('#qlist'),status=box.querySelector('#qstatus');
 function draw(){

@@ -4,3 +4,11 @@ body :is(a,button,summary,select,input,textarea):focus-visible{outline:3px solid
 #journal66 img[src$="67.png"]{height:auto;object-fit:contain;background:#f6f8fc}
 .backup75{display:grid;place-items:center;padding:24px;width:100%;aspect-ratio:1.58;background:#edf3ff;color:#173982;border-radius:12px;font-size:20px;margin-bottom:16px}
 @media(prefers-reduced-motion:reduce){html,body,body *{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+/* The rounded label supplies the visible focus ring for this input. */
+#quick .qtop input{background:transparent;padding:0;width:0;flex:1 1 0;height:46px}
+#quick .qtop input:focus{outline:none;box-shadow:none}
+#quick .qtop label:focus-within{border-color:#214ba4;box-shadow:0 0 0 3px #e5edff}
+#quick .qtop svg{width:20px;height:20px;flex:none}
+#quick .qtop button{flex:0 0 44px;display:grid;place-items:center;padding:0;line-height:1;color:#173260}
+#quick .qtop{gap:10px}
+@media(forced-colors:active){#quick .qtop label:focus-within{outline:2px solid Highlight}}
