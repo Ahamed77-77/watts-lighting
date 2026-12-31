@@ -2,7 +2,7 @@ function swap5(btn){
  const src=btn.querySelector('img');
  document.querySelectorAll('.photo4 img,#zoom4 img').forEach(img=>{img.src=src.src;img.alt=src.alt});
  document.querySelectorAll('.thumb5 button').forEach(b=>b.setAttribute('aria-pressed',b===btn));
- document.querySelector('.photo4 span').textContent=src.alt==='Panel'?'＋ Zoom':'Room inspiration · Zoom';
+ document.querySelector('.photo4 span').textContent=src.alt==='Panel'?'＋ Zoom':'＋ Zoom';
 }
 function like5(toggle){
  const key='fav-'+location.pathname;

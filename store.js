@@ -6,8 +6,8 @@ function skuNumber(shapeIndex, wattIndex, lightMode) {
 }
 
 // Enter approved LKR prices by SKU. Missing values trigger a quote request.
-// HOMEMART brand page sale prices. Round 6W daylight and square 18W daylight unlisted.
-const prices = {
+// HOMEMART brand page sale prices. Round 6W daylight and square 18W daylight use demo prices.
+const prices = { WAT0001:1188, WAT0013:2280,
  WAT0002:1188, WAT0003:1818, WAT0004:1818, WAT0005:2280,
  WAT0006:2280, WAT0007:3036, WAT0008:2760, WAT0009:1188,
  WAT0010:1188, WAT0011:1818, WAT0012:1818, WAT0014:2280,
