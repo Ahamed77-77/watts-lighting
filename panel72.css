@@ -1,0 +1,15 @@
+.page:has(.pdp){padding-inline:max(4%,calc((100% - 1380px)/2))}
+.pdp h1 span{display:block;color:#3f5475;font:600 18px/1.35 Arial;letter-spacing:0;margin-top:8px}
+.pdp h1 span:before{content:"";display:inline-block;width:13px;height:13px;border-radius:50%;background:#c8e8ff;border:1px solid #98bbdd;margin-right:8px;vertical-align:middle}
+.pdp:has(.options4 a.on[href*="3000k"]) h1 span:before{background:#ffd38a;border-color:#edb858}
+.page .pdp h1{margin:10px 0 14px;line-height:1.14}
+.demo72{color:#893814;background:#fff1e6;border-radius:10px;padding:10px;font-size:14px}
+.page .info4{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:start;margin-top:34px}
+.page .info4 h2{font-size:26px;margin:0 0 18px;letter-spacing:-.04em}
+.page .info4 .foot72{font-size:14px;margin-top:10px}
+.questions72 details{border-bottom:1px solid #dce3ef}
+.questions72 summary{display:flex;align-items:center;justify-content:space-between;padding:17px 0;gap:14px;line-height:1.35;font-weight:bold;color:#142e68;border:0}
+.questions72 summary:after{flex:none;margin-right:6px}
+.page .questions72 p{font-size:16px;margin:0 0 18px}
+.questions72 a{color:#19429b;font-weight:bold}
+@media(max-width:850px){.page .info4{display:block}.questions72{margin-top:28px}.page .info4 h2{font-size:22px}.page .pdp h1{font-size:25px}.pdp h1 span{font-size:16px}.crumb4{font-size:13px}}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /watts-lighting/
+
+Sitemap: https://ahamed77-77.github.io/watts-lighting/sitemap.xml

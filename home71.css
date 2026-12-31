@@ -1,0 +1,7 @@
+#home .copy .cta{display:inline-flex;align-items:center;justify-content:center;color:#fff;background:#1d4196;border:1px solid #ffffff50;min-height:48px;font:bold 16px Arial;padding:15px 22px;border-radius:10px}
+#home .copy .cta:hover{background:#112e73}
+.eyebrow71{display:flex;gap:12px;align-items:center;font:bold 13px Arial;letter-spacing:2.4px;color:white;margin-bottom:12px}
+.eyebrow71:before{content:"";width:28px;height:3px;background:#ff773c}
+#home .copy .compare{color:white}
+#faq a{color:#193f96;font-weight:bold}
+@media(max-width:540px){#home .copy .cta,#home .copy .compare{font-size:14px;padding:13px 10px}#home .copy .compare{padding-right:0}}

@@ -1,0 +1,6 @@
+.skip75{position:fixed;top:-200px;left:10px;padding:14px;background:white;color:#153780;z-index:99999}
+.skip75:focus{top:10px}
+body :is(a,button,summary,select,input,textarea):focus-visible{outline:3px solid #1555ba;outline-offset:2px;box-shadow:0 0 0 5px white}
+#journal66 img[src$="67.png"]{height:auto;object-fit:contain;background:#f6f8fc}
+.backup75{display:grid;place-items:center;padding:24px;width:100%;aspect-ratio:1.58;background:#edf3ff;color:#173982;border-radius:12px;font-size:20px;margin-bottom:16px}
+@media(prefers-reduced-motion:reduce){html,body,body *{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}

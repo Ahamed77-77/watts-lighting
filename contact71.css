@@ -1,0 +1,29 @@
+#contact71{background:white;color:#102d63}
+.welcome71{background:linear-gradient(120deg,#edf3ff,#f9fbff)}
+.pair71{display:grid;grid-template-columns:1fr 1.06fr;gap:7%;width:min(90%,1140px);margin:auto;padding:clamp(38px,5vw,76px) 0;align-items:center}
+#contact71 small{display:flex;align-items:center;gap:10px;color:#264891;font:bold 12px Arial;letter-spacing:2px}
+#contact71 small:before{content:"";height:3px;width:30px;background:#e8582b}
+#contact71 h1,#contact71 h2,#contact71 h3{color:#102d63;font:bold clamp(48px,6vw,82px)/1.06 Arial;letter-spacing:-.055em;margin:16px 0}
+#contact71 h1 span{color:#e8582b}
+#contact71 h2{font-size:clamp(30px,3vw,42px)}
+#contact71 h3{font-size:20px;letter-spacing:-.03em;margin:0 0 6px}
+#contact71 p{color:#415571;font:18px/1.6 Arial;margin:12px 0 22px}
+#contact71 a{color:#1d3f96;display:inline-flex;align-items:center;gap:9px;min-height:44px;font:bold 16px Arial}
+.direct71,.help71{display:flex;gap:10px;flex-wrap:wrap}
+#contact71 .direct71 a{padding:13px 16px;background:#1d3f96;color:white;border-radius:10px}
+#contact71 .direct71 a+a,#ask71 button{background:#08744f}
+.direct71 svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+.skip71{margin-top:14px}
+#ask71{display:grid;grid-template-columns:minmax(0,1fr);background:white;border-radius:22px;box-shadow:0 12px 42px #1d3f9612;padding:clamp(20px,3vw,36px)}
+#ask71 h2{font-size:27px;margin:0}
+#ask71 label{font:bold 15px Arial;margin:18px 0 7px}
+#ask71 label span{font-weight:400}
+#ask71 :is(select,input,textarea){border-radius:9px;background:#f6f8fc;border:1px solid #d9e1ef;padding:12px;width:100%;font:16px/1.4 Arial;margin:0;color:#153264;resize:vertical}
+#ask71 button{display:flex;justify-content:center;align-items:center;gap:12px;color:white;margin-top:19px;font:bold 16px Arial;border-radius:10px;padding:15px 8px}
+#ask71 p{font-size:14px;margin:10px 0 0;text-align:center}
+#visit71{scroll-margin-top:110px}
+#visit71 img{width:100%;border-radius:18px;aspect-ratio:1.42;object-fit:cover}
+.location71{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:17px 0;border-top:1px solid #dde5f1;font:15px/1.5 Arial;color:#465777}
+#visit71 a{white-space:nowrap;font-size:14px}
+.help71{padding:22px 5%;justify-content:center;gap:4vw;background:#f5f8fe}
+@media(max-width:800px){.pair71{grid-template-columns:100%;gap:20px;padding:30px 0}#visit71 img{order:2}#contact71 p{font-size:16px}#ask71 p{font-size:13px}#contact71 .direct71 a{padding:12px 9px;font-size:14px}.direct71 svg{width:17px}.skip71{margin-top:4px}.help71{gap:6px 20px}#contact71 .help71 a{font-size:14px}}

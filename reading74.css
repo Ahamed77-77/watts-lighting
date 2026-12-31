@@ -1,0 +1,16 @@
+#journal66{width:min(95%,1360px)}
+#journal66 .cards66{border:0}
+#journal66 .layout69{max-width:1170px;margin:auto}
+#journal66 .compare74{background:#eff4ff;border-radius:14px;padding:20px;margin:24px 0;display:grid;gap:12px}
+#journal66 .compare74 a{margin:0;display:block}
+.jump74{display:none}
+#journal66 .hero66[src^="data:"]{object-fit:contain;background:#f6f8fc;object-position:center}
+@media(max-width:900px){
+#journal66{width:calc(100% - 32px);padding-top:22px}
+#journal66 .jump74{display:block;margin:16px 0;color:#1d3f96}
+.jump74 summary{font-weight:bold;cursor:pointer;padding:10px 0}
+#journal66 .jump74 a{display:block;padding:10px 0;line-height:1.4}
+#journal66 article .copy66{width:100%;padding-inline:0}
+#journal66 article .copy66 p{font-size:17px;line-height:1.62}
+#journal66 h2{scroll-margin-top:140px}
+}
