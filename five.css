@@ -47,3 +47,20 @@ header .bag svg{margin:4px 9px 0 0}
 .brands5.ready>div.controls{display:flex;justify-content:center;gap:12px;margin-top:18px}
 .brands5 .controls button{border-radius:50%;background:#eef3ff;color:#1d3f96;width:44px;height:44px;display:grid;place-items:center}
 }
+html body :is(a,button,a *,button *):not(del){text-decoration-line:none!important}
+html body :is(a,button):focus-visible{outline:3px solid #539ded;outline-offset:2px}
+header #menu{width:48px;height:48px;padding:9px;margin-left:-9px;flex:none}
+#menu svg{display:block}
+.more64{margin:36px auto 22px;color:#142e68}
+.more64>div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.more64 article{display:flex;flex-direction:column;position:relative;background:white;border:1px solid #dbe3ef;border-radius:16px;padding:16px;text-align:left}
+.more64 article a{flex:1;color:inherit;line-height:1.35}
+.more64 article img{width:100%;height:155px;object-fit:contain;padding:15px 0 5px;display:block}
+.more64 small,.more64 del{display:block;font-size:14px;color:#52617c;margin:5px 0}
+.more64 em{position:absolute;top:9px;left:9px;color:#a23313;background:#ffede6;font:bold 12px Arial;border-radius:20px;padding:4px 8px}
+.more64 b{font-size:21px;color:#1d3f96}
+.more64 button{border-radius:9px;background:#1d3f96;color:white;font-weight:bold;min-height:44px;margin-top:12px;width:100%}
+.more64 article:hover{border-color:#7996d8}
+.more64>a{display:block;text-align:center;font-weight:bold;color:#1d3f96;padding:18px}
+@media(max-width:850px){.more64>div{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.more64 article{padding:10px;font-size:15px}.more64 article img{height:118px;padding-top:25px}.more64 small,.more64 del{font-size:12px}.more64 b{font-size:18px}.more64 button{font-size:14px;padding:5px}}
+.more64 article small{text-transform:none;letter-spacing:normal;font-weight:400}.more64 strong{display:block;text-wrap:balance}
